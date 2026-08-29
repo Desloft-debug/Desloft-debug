@@ -19,6 +19,5 @@ C · C# · Python · Verilog · SQL · Linux · Docker · PostgreSQL
 
 Контакты
 
-• Почта: typespla@gmail.com
 • Telegram: @pozytronus
 
